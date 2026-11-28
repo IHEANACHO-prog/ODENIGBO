@@ -1,0 +1,31 @@
+{
+ "name": "ODENIGBO",
+ "short_name": "ODENIGBO",
+ "id": "./index.html",
+ "description": "Offline study app for ODENIGBO, an Igbo SSCE anthology, with reading, search, quizzes, flashcards and progress tracking.",
+ "lang": "ig",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F6EBD4",
+ "theme_color": "#C8201E",
+ "categories": [
+  "education",
+  "reference"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
