@@ -1,6 +1,6 @@
 # ODENIGBO
 
-An offline study app for *ODENIGBO: Nchịkọta Agụmagụ A Họpụtara Maka Ule SSCE (SS 1–3)*, by Iheanacho C. M.
+An offline study app - *ODENIGBO: Nchịkọta Agụmagụ A Họpụtara Maka Ule SSCE (SS 1–3)*, by Iheanacho C. M.
 
 ## Features
 - Read the full anthology: poetry, prose and drama sections
