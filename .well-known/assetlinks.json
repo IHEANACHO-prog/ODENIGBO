@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.iheanacho_prog.odenigbo",
-        "sha256_cert_fingerprints": ["6B:0F:22:0D:FF:22:5B:3C:8F:35:95:E2:F6:AC:CA:DB:AB:80:82:86:56:11:78:AC:8F:98:C6:1B:2C:70:36:50"]
-      }
-    }]
